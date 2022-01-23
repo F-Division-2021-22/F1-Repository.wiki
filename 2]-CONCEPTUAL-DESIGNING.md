@@ -10,6 +10,39 @@
 
 
 
-###     2.2 Function tree
+###     2.2 Function tree        ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/FUNCTION%20TREE.png) 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ###   2.3 Morphologycal Chats 
+
+  |SL.NO | sub functions | Means 1 | Means 2 | Means 3 |
+  
+  |1. | Sensing chocolate colour | 
+
+
+       
+
+        
 
      
