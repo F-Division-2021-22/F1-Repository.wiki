@@ -1,7 +1,12 @@
-##  3.1 ESTABLISHING FUNCTIONS
+###    3.1 ESTABLISHING FUNCTIONS
 
  |SL.NO | FUNCTIONS FROM USER PERSPECTIVE | FUNCTION FROM DESIGNER PERSPECTIVE |
  |------|---------------------------------|------------------------------------|
- |1. | machine should sort 
+ |1. | machine should sort based on colour of the chocolate | sorting of chocolate |
+ |2. | machine should show how many chocolate are sorted | the system consists of circular conveyor to carry chocolate from machine to basket |
+ |3. | machine should detect the obstacles | notify after completion |
+ |4. | machine should be user friendly | to know completion of process buzzer is used |
+ |5. |                                 | IR sensors detects the products |
 
- 
+
+   3.2
