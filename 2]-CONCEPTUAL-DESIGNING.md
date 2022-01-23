@@ -38,7 +38,7 @@
 
   |SL.NO | sub functions | Means 1 | Means 2 | Means 3 |
   |------|---------------|---------|---------|---------|
-  |1. | Sensing chocolate colour | ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/ultrasonic-sensor-hc-sr04-500x500.jpg) | 
+  |1. | Sensing chocolate colour | ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/ultrasonic-sensor-hc-sr04-500x500.jpg) | ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/photoelectric-sensors-500x500.jpg) |
  
 
        
