@@ -1,4 +1,4 @@
-###    3.1 ESTABLISHING FUNCTIONS
+###    2.1 ESTABLISHING FUNCTIONS
 
  |SL.NO | FUNCTIONS FROM USER PERSPECTIVE | FUNCTION FROM DESIGNER PERSPECTIVE |
  |------|---------------------------------|------------------------------------|
@@ -9,4 +9,7 @@
  |5. |                                 | IR sensors detects the products |
 
 
-   3.2
+
+###     2.2 Function tree
+
+     
