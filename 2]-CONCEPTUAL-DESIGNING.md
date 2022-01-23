@@ -37,9 +37,9 @@
   ###   2.3 Morphologycal Chats 
 
   |SL.NO | sub functions | Means 1 | Means 2 | Means 3 |
-  
-  |1. | Sensing chocolate colour | 
-
+  |------|---------------|---------|---------|---------|
+  |1. | Sensing chocolate colour | ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/ultrasonic-sensor-hc-sr04-500x500.jpg) | 
+ 
 
        
 
