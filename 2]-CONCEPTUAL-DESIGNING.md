@@ -46,7 +46,11 @@
 
  ###  2.4 Selection of means for each concepts
  |SL.NO | SUB-FUNCTIONS | CONCEPT 1 | CONCEPT 2 | CONCEPT 3 |
- |01. | 
+ |------|---------------|-----------|-----------|-----------|
+ |01. | Detecting product colour | Ultrasonic sensor | Photoelectric sensor | colour sensor |
+ |02. | Product movement | flat belt conveyor | circular conveyor | portable conveyor |
+ |03. | Placing product | robot hand |stepper motor | pipe |
+ |04. | Indication after completion | buzzer | LED | electric bell |   
  
 
        
