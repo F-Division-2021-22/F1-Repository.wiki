@@ -74,5 +74,5 @@
    ## Problem definition version 1.3:
       Design a model that serves as a colour sorting which sorts chocolate based on the colour of he chocolate
       with safety measures. the machine should be 4ft-5ft in size and the cost of the machine should be within 4000/-
-      the machine should be ready within 3 months and the machine should sort different colour chocolate. the machine should 
-      have led light while sensing. There should be buzzer after completion of the process.     
+      the machine should be ready within 3 months and the machine should sort different colour chocolate. 
+      the machine should have led light while sensing. There should be buzzer after completion of the process.     
