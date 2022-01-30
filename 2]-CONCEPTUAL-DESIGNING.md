@@ -10,7 +10,7 @@
 
 
 
-###     2.2 Function tree        ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/FUNCTION%20TREE.png) 
+###     2.2 Function tree         
 
 
 
