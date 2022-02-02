@@ -10,8 +10,8 @@
 
    ### ACTIVITY 4.2 SUB SYSTEMS LIST
 
-  |SL.NO | SUB SYSTEMNS |
-  |------|--------------|
-  | 01 | HANDLING UNIT |
-  | 02 | SORTING UNIT |
-  | 03 | INDICATION UNIT |
+  |SL.NO | SUB SYSTEMNS | Functions of sub system |
+  |------|--------------|-------------------------|
+  | 01 | HANDLING UNIT | it handles the movement of chocolate | 
+  | 02 | SORTING UNIT | separation of chocolate and convey to respective container | 
+  | 03 | INDICATION UNIT | indicating completion of process |
