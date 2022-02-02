@@ -6,7 +6,7 @@
  |2. | machine should show how many chocolate are sorted | the system consists of circular conveyor to carry chocolate from machine to basket |
  |3. | machine should detect the obstacles | notify after completion |
  |4. | machine should be user friendly | to know completion of process buzzer is used |
- |5. |                                 | IR sensors detects the products |
+ |5. |                                 | colour sensors detects the products |
 
 
 
