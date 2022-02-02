@@ -39,7 +39,7 @@
   |SL.NO | sub functions | Means 1 | Means 2 | Means 3 |
   |------|---------------|---------|---------|---------|
   |1. | Detecting product colour | colour sensor 1 ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/colour-sensor-500x500.png)  |colour sensor 2 ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/61ZTiTud3LL._SX355_.jpg) |colour sensor 3 ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/Color-Sensor.jpg) |
- |2. |Product movement |flat belt conveyor ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/manual-flat-belt-conveyor-500x500.jpg) | circular conveyor ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/download%20circular.jpg) |portable conveyor  |
+ |2. |Product movement |flat belt conveyor ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/manual-flat-belt-conveyor-500x500.jpg) | circular conveyor ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/download%20circular.jpg) |portable conveyor ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/FCXSJR1K84NGPHI.jpg)  |
  |3. | Placing product | robot hand ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/robotics-3-png-500x500.png) |stepper motor ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/download%20motor.jpg) |pipe ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/pipe.jpg) |
  |4. | Indication after completion |buzzer ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/buzzer.jpg) |LED ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/LEDrainbow.jpg) |electric bell ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/1200px-DoorBell_001.jpg) |
 
@@ -47,7 +47,7 @@
  ###  2.4 Selection of means for each concepts
  |SL.NO | SUB-FUNCTIONS | CONCEPT 1 | CONCEPT 2 | CONCEPT 3 |
  |------|---------------|-----------|-----------|-----------|
- |01. | Detecting product colour | Ultrasonic sensor | Photoelectric sensor | colour sensor |
+ |01. | Detecting product colour | Colour sensor 1 | colour sensor 2 | colour sensor 3 |
  |02. | Product movement | flat belt conveyor | circular conveyor | portable conveyor |
  |03. | Placing product | robot hand |stepper motor | pipe |
  |04. | Indication after completion | buzzer | LED | electric bell |   
