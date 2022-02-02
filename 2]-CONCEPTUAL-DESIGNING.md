@@ -39,7 +39,7 @@
   |SL.NO | sub functions | Means 1 | Means 2 | Means 3 |
   |------|---------------|---------|---------|---------|
   |1. | Detecting product colour | colour sensor 1 ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/colour-sensor-500x500.png)  |colour sensor 2 ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/61ZTiTud3LL._SX355_.jpg) |colour sensor 3 ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/Color-Sensor.jpg) |
- |2. |Product movement |flat belt conveyor ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/manual-flat-belt-conveyor-500x500.jpg) | circular conveyor ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/download%20circular.jpg) |portable conveyor ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/portable-belt-conveyor-500x500.jpg) |
+ |2. |Product movement |flat belt conveyor ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/manual-flat-belt-conveyor-500x500.jpg) | circular conveyor ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/download%20circular.jpg) |portable conveyor  |
  |3. | Placing product | robot hand ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/robotics-3-png-500x500.png) |stepper motor ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/download%20motor.jpg) |pipe ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/pipe.jpg) |
  |4. | Indication after completion |buzzer ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/buzzer.jpg) |LED ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/LEDrainbow.jpg) |electric bell ![](https://github.com/F-Division-2021-22/F1-Repository/blob/main/1200px-DoorBell_001.jpg) |
 
