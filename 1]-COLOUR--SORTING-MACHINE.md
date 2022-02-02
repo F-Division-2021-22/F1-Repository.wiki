@@ -15,7 +15,7 @@
  |3. | What should be the cost of the machine | lesser then 4000 | Constraint |
  |4. | Is this  machine user friendly | yes | Objective |
  |5. | What should be the weight of the machine | lesser then or equal to 4kg | Constraint |
- |6. | What should be the size of the machine | 4*5(feet) | Constraint |
+ |6. | What should be the size of the machine | 2*3(feet) | Constraint |
  |7. | Would you like to have an indicator after sorting | yes | Function |
  |8. | What type of indicator you want, LED or music or buzzer or all three | buzzer | Function |
  |9. | Within how many days you want the machine to be ready | the machine should be ready within 1 month | Constraint |
@@ -48,7 +48,7 @@
 
    ### 1.4)Identifying Constraints
 
- | 1. | size 4*5ft |
+ | 1. | size 2*3ft |
  |----|------------|
  | 2. | cost of the machine lesser then or equal to Rs 4000 |
  | 3. | machine should be less then 4kg weight |
@@ -73,6 +73,6 @@
 
    ## Problem definition version 1.3:
       Design a model that serves as a colour sorting which sorts chocolate based on the colour of he chocolate
-      with safety measures. the machine should be 4*5ft in size and the cost of the machine should be within 4000/-
+      with safety measures. the machine should be 2*3ft in size and the cost of the machine should be within 4000/-
       the machine should be ready within 1 months and the machine should sort different colour chocolate. 
       the machine should have led light while sensing. There should be buzzer after completion of the process.     
