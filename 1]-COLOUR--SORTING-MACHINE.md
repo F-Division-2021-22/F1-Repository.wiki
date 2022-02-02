@@ -65,7 +65,7 @@
   ### 1.5)Identifying  Functions: 
 
  
- | 1. | Ditect the right colour of the chocolate |
+ | 1. | Detect the right colour of the chocolate |
  |----|------------------------------------------|
  | 2. | Indicate that process is completed |
  | 3. | sorting process should be correct based on the colour |
