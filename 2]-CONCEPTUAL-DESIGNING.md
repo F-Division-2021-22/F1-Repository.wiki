@@ -34,7 +34,7 @@
 
 
 
-  ###   2.3 Morphologycal Chats 
+  ###   2.3 Morphological Chats 
 
   |SL.NO | sub functions | Means 1 | Means 2 | Means 3 |
   |------|---------------|---------|---------|---------|
