@@ -2,9 +2,7 @@
 
 
  ## Need statement:
-  A chocolate factory has workers to separate the chocolates based on its colour.
-  
-  As its difficult to sort it by workers the factory owner needs an automatic colour sorting machine to make work easier.
+  KPMAV chocolate industry in belgaum is looking for sorting machine that sorts the chocolate based on colours.
   
 ###  1.1)Question and Answers
    
