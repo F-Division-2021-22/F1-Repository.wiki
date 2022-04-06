@@ -40,8 +40,8 @@
  | 4. | safety measures |
 
    ##   Problem definition version 1.1:
-        Design a model that serves as a chocolate sorting which sorts chocolate based on colour of the chocolate 
-        which should have safety measure and the machine should be automatic and the machine should be user friendly.
+        Design a model that serves as a sorting which sorts chocolate based on colour of the chocolate 
+        it should have safety measure and the machine should be automatic and the machine should be user friendly.
 
 
    ### 1.4)Identifying Constraints
