@@ -40,7 +40,7 @@
  | 4. | safety measures |
 
    ##   Problem definition version 1.1:
-        Design a model that serves as a sorting which sorts chocolate based on colour of the chocolate 
+        Design a model that serves as a sorting the chocolates based on colour of the chocolate 
         it should have safety measure and the machine should be automatic and the machine should be user friendly.
 
 
@@ -56,9 +56,9 @@
 
   ##  Problem definition version 1.2:
     
-     Design a model that serves as a sorting which sorts chocolate based on the colour of the chocolate 
+     Design a model that serves as a sorting the chocolates based on the colour of the chocolate 
      with safety measures. The machine should be 4*5ft in size and the cost of the machine should be within 4000/-. 
-     The machine should be ready within 1 months and the machine should sort different colour chocolate.  
+     
 
   ### 1.5)Identifying  Functions: 
 
@@ -70,7 +70,6 @@
  | 4. | LED light while sensing |
 
    ## Problem definition version 1.3:
-      Design a model that serves as a sorting which sorts chocolate based on the colour of he chocolate
+      Design a model that serves as a sorting the chocolates based on the colour of he chocolate
       with safety measures. The machine should be 2*3ft in size and the cost of the machine should not exceed 4000/-
-      the machine should be ready within 1 months and the machine should sort different colour chocolate. 
-      the machine should have led light while sensing. The completion of the process should be indicated by the  buzzer.     
+      The machine should have led light while sensing. The completion of the process should be indicated by the  buzzer.     
