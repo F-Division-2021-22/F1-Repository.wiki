@@ -49,7 +49,7 @@
  |------|---------------|-----------|-----------|-----------|
  |01. | Detecting product colour | Colour sensor 1 | colour sensor 2 | colour sensor 3 |
  |02. | Product movement | flat belt conveyor | circular conveyor | portable conveyor |
- |03. | Placing product | robot hand |stepper motor | pipe |
+ |03. | Placing product | robot hand |stepper motor | servo motor |
  |04. | Indication after completion | buzzer | LED | electric bell |   
  
 
